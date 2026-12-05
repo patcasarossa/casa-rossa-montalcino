@@ -17,7 +17,7 @@
     "eyebrow": "Welcome",
     "heading": "Where every window frames the vineyards",
     "lede": "Casa Rossa sits on the highest point of the Frescobaldi Castelgiocondo estate, with views in every direction across vines, forest and the hills of the Val d'Orcia.",
-    "text": "Restored with patience over a decade, the house has been brought to life with style and comfort in every detail: crystal chandeliers and deep sofas, old chestnut beams and a professional kitchen, quiet corners for reading and a saltwater pool for long afternoons. It is a home first, full of character, art and books, and made for sharing.",
+    "text": "Restored with patience over a decade, the house has been brought to life with style and comfort in every detail: crystal chandeliers, deep sofas, old chestnut beams and a professional kitchen, quiet corners for reading and a saltwater pool for long afternoons. It is a home first, full of character, art and books made for sharing.",
     "text_muted": "The house is surrounded by a hectare and a half of olive groves, fruit trees and a garden of native plants, where swallows nest under the eaves and owls call at night. The castle is a fifteen-minute walk along the white roads, and Montalcino is a fifteen-minute drive.",
     "facts": [
       {
@@ -53,8 +53,8 @@
       },
       {
         "image": "/images/dining-formal-sm.jpg",
-        "alt": "Formal dining room laid for dinner, with crystal chandelier, mirrored wall and long wooden table",
-        "title": "Formal dining room",
+        "alt": "Dining room laid for dinner, with crystal chandelier, mirrored wall and long wooden table",
+        "title": "Dining room",
         "text": "A long table beneath a crystal chandelier, for the dinners that go on well past midnight."
       },
       {
@@ -65,7 +65,7 @@
         "focus": "50% 30%"
       },
       {
-        "image": "/images/living-area.jpg",
+        "image": "/images/f6ef1c50-5e85-496a-8dfe-6522f3e3718b.jpg",
         "alt": "Lounge with deep sofa, books and floor lamp",
         "title": "The lounge",
         "text": "Deep sofas, stacks of books and a fire for cooler evenings."
