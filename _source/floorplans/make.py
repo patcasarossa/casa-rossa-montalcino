@@ -104,7 +104,7 @@ g.append(rect(1160, 470, 625, 350, fill="none", sw=1.5, dash="9 8"))
 g.append(label(1472, 645, "Courtyard", 50, "serif", MUTED))
 outline = [(480,460),(1160,460),(1160,130),(1785,130),(1785,470),(1160,470),(1160,1100),(1085,1100),(1085,1375),(480,1375),(480,1100),(270,1100),(270,840),(480,840)]
 g.append(poly(outline, sw=0))
-rooms = [(480,460,280,330,"Lounge"),(760,460,290,330,"Kitchen and\ndining"),(1050,460,110,230,"Hall"),(1050,690,110,100,"Store"),
+rooms = [(480,460,280,330,"Lounge"),(760,460,290,330,"Kitchen and\ndining"),(1050,460,110,230,""),(1050,690,110,100,"Store"),
          (480,790,310,310,"La Saletta"),(790,790,270,310,"Dining room"),(1060,790,100,310,""),
          (480,1100,280,275,"Winter\nsitting room"),(760,1100,325,275,""),
          (270,840,210,85,"Guest\ncloakroom"),(270,925,210,175,"Boiler\nroom")]
@@ -117,17 +117,17 @@ g.append(poly(outline, fill="none"))
 g.append(stairs(405, 1105, 70, 270, 12))
 g += [
     double_door(560, 790, "h", 140, 1),     # lounge / La Saletta, double doors
-    opening(825, 790, "h", 155),            # kitchen / dining room
-    opening(760, 525, "v", 180),            # lounge / kitchen, wide opening
-    opening(1050, 555, "v", 130),           # kitchen / hall
-    door(1160, 575, "v", 55, -1, outer=True),   # hall / courtyard
+    gap(825, 790, "h", 155),                # kitchen / dining room (open, no jambs per Pat)
+    gap(760, 525, "v", 180),                # lounge / kitchen, wide opening
+    gap(1050, 555, "v", 130),               # kitchen / hall
+    double_door(1160, 575, "v", 115, -1, outer=True),   # hall / courtyard, widened to the store wall (Pat 2026-12)
     door(1055, 690, "h", 45, -1),           # hall / store
     door(1470, 380, "h", 50, -1),           # en-suite
     double_door(1595, 470, "h", 110, 1, outer=True),  # bedroom five / courtyard, French doors
     door(1060, 900, "v", 55, 1),            # dining room / passage
     door(1160, 840, "v", 55, -1, outer=True),   # passage / outside
     door(980, 1100, "h", 55, 1),            # dining room / unlabelled room
-    door(560, 1100, "h", 55, 1),            # La Saletta / winter sitting room
+    door(560, 1100, "h", 95, 1),            # La Saletta / winter sitting room, wider (Pat 2026-12)
     door(480, 860, "v", 45, -1),            # La Saletta / guest cloakroom
     door(300, 1100, "h", 50, -1, outer=True),   # boiler room / outside
     double_door(520, 1375, "h", 190, 1, outer=True),  # winter sitting room / garden, double doors
