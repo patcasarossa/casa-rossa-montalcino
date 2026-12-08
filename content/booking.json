@@ -55,7 +55,7 @@
       {
         "title": "Payment",
         "items": [
-          "A deposit of [[50%]] is due within 3 days of booking. Your booking is confirmed once the deposit is received.",
+          "A deposit of [[30%]] is due within 3 days of booking. Your booking is confirmed once the deposit is received.",
           "The balance is due [[60]] days before arrival. For bookings made within [[60]] days of arrival, full payment is due on booking."
         ]
       },
