@@ -1,16 +1,16 @@
 {
-  "meta_title": "Services and Experiences · Casa Rossa, Montalcino",
+  "meta_title": "Tailored Experiences · Casa Rossa, Montalcino",
   "meta_description": "Housekeeping, private transfers, chefs, wine tastings, cooking classes and more at Casa Rossa, Montalcino.",
   "hero": {
     "image": "/images/services-enoteca.jpg",
     "eyebrow": "Casa Rossa · Montalcino",
-    "heading": "Services and Experiences",
+    "heading": "Tailored Experiences",
     "text": "Everything arranged, so you can simply enjoy it."
   },
   "wine": {
     "eyebrow": "Wine",
     "heading": "You come to Montalcino for the wine",
-    "lede": "Montalcino is the home of Brunello, one of the world's great wines, and Casa Rossa sits among some of its finest vineyards. So we have a wine expert on hand.",
+    "lede": "Montalcino is the home of Brunello, one of the world's great wines, and Casa Rossa sits among some of its finest vineyards. Our wine expert is on hand to help you discover the best of the region.",
     "paragraphs": [
       "Stephanie Barnett leads the high-end client relationships for an exclusive wine members' club in London. She can arrange wine tours of the estates, private tastings and other wine experiences around your stay, whether that is your first taste of Brunello or a search for a particular vintage.",
       "Tell us what you enjoy and Stephanie will plan the rest."
@@ -38,7 +38,7 @@
       },
       {
         "title": "Restaurant reservations",
-        "text": "We have eaten at all of them. Ask for our list and we will book your table."
+        "text": "We have eaten at all of them. Ask for our recommendations and we'll gladly reserve a table for you."
       },
       {
         "title": "Private chef",
@@ -46,35 +46,35 @@
       },
       {
         "title": "Brunello tastings",
-        "text": "Visits to some of Montalcino's finest estates, with a long gourmet lunch."
+        "text": "Exclusive visits to some of Montalcino's finest estates."
       },
       {
         "title": "Cooking classes",
-        "text": "Learn fresh pasta or a local speciality, then eat what you have made, with a glass of Brunello."
+        "text": "Learn to prepare authentic Tuscan pasta, then sit down to enjoy the fruits of your endeavours with a glass of Brunello."
       },
       {
         "title": "Guided walks",
-        "text": "Hundreds of kilometres of trails cross the Val d'Orcia, and many end at a wonderful restaurant where we can book lunch."
+        "text": "Discover the beautiful trails of the Val d'Orcia, where scenic walks can end with a leisurely lunch at one of the region's local osterias."
       },
       {
         "title": "Cycling",
-        "text": "Bikes and e-bikes to hire for your stay, or a guided ride through the vineyards and along the white roads, with a stop for lunch on the way."
+        "text": "Explore the vineyards and scenic white roads of Tuscany by bike or e-bike, available to hire throughout your stay, or enjoy a guided ride with a leisurely lunch on the way. "
       },
       {
         "title": "Yoga and personal training",
-        "text": "Private yoga classes or one-to-one training sessions, at the house, by the pool or out among the olive trees."
+        "text": "Enjoy private yoga classes or personal training sessions in the tranquility of the house, beside the pool or surrounded by olive trees."
       },
       {
         "title": "Horse riding",
-        "text": "Rides through the vineyards and woodland around Montalcino, with local stables and guides."
+        "text": "Enjoy guided horseback rides through Montalcino's picturesque vineyards and tranquil woodlands ."
       },
       {
         "title": "Days out",
-        "text": "Guided tours of Siena and beyond, or a day at a beach club on the coast with a seafood lunch."
+        "text": "Discover the beauty and history of Siena and beyond with a private guided tour or escape to the Tuscan coast for a relaxing day at a beach club whilst enjoying a fresh seafood lunch."
       },
       {
         "title": "Peace of mind",
-        "text": "We can help with the local pharmacy, a doctor or anything else you need during your stay."
+        "text": "Whether you need a pharmacy, a doctor or simply a little local assistance, we are here to ensure your stay is as comfortable and carefree as possible"
       }
     ]
   },
