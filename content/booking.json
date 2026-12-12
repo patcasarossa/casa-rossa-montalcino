@@ -72,18 +72,20 @@
         ]
       },
       {
-        "title": "Cancellation",
+        "title": "Cancellation ",
         "items": [
-          "The deposit is non-refundable unless we are able to re-let your week.",
-          "The balance is non-refundable once paid.",
-          "We strongly recommend travel insurance that covers cancellation."
+          "We understand that plans can sometimes change and aim to be as fair and flexible as possible while protecting confirmed bookings.\n",
+          "Deposit: The booking deposit is non-refundable. However, if you need to cancel and we successfully re-let your reserved dates, we will refund your deposit.\n",
+          "Balance Payment: Once the remaining balance has been paid, it is non-refundable. However, if we successfully re-let your cancelled dates, we will endeavour to offer a partial refund, taking into account the amount recovered from the replacement booking.\n",
+          "Insurance: We strongly recommend that all guests arrange comprehensive travel insurance covering cancellation, illness, travel disruption and other unforeseen circumstances.\n",
+          "Cancellations: All cancellations must be made in writing. We will make reasonable efforts to re-let cancelled dates but cannot guarantee that a replacement booking will be secured.\n",
+          "Refunds: Any applicable refund will be processed once the replacement booking has been confirmed and payment received"
         ]
       },
       {
         "title": "Children",
         "items": [
-          "The weekly rate covers up to 10 guests, children included.",
-          "Children under 3 stay free and don't count towards the 10 if they sleep in a cot or child's bed. We have a BabyBjörn travel cot, a wooden cot and two small children's beds."
+          "The weekly rate accommodates up to 10 guests, plus an additional 2 children aged 3 years and 2 infants aged 2 years or under. Two child beds and two cots are provided for their use. Please note that children aged 4 years and over count towards the maximum of 10 guests"
         ]
       }
     ]
@@ -92,9 +94,9 @@
     "heading": "House rules",
     "list": [
       "Check-in from 4pm, check-out by 10am.",
-      "A maximum of 10 guests, with no parties or events.",
-      "Passports or ID are required for all guests, as Italian law requires us to register every guest.",
-      "No smoking indoors, and no pets."
+      "A maximum of 10 guests is permitted. Parties and events are not allowed.",
+      "A valid Passports or ID are required for all guests, as Italian law requires us to register every guest.",
+      "No smoking indoors is prohibited, and pets are not allowed."
     ]
   },
   "enquire": {
