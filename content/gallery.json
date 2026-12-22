@@ -24,6 +24,9 @@
           "column": "Right"
         },
         {
+          "caption": "the comfy velvet sofa in the lounge"
+        },
+        {
           "image": "/images/living-area2.jpg",
           "caption": "Winter sitting room",
           "column": "Centre"
@@ -52,10 +55,6 @@
           "image": "/images/kitchen-spices.jpg",
           "caption": "Kitchen shelves",
           "column": "Left"
-        },
-        {
-          "image": "/images/f6ef1c50-5e85-496a-8dfe-6522f3e3718b.jpg",
-          "caption": "the comfy velvet sofa in the lounge"
         },
         {
           "image": "/images/living-area.jpg",
