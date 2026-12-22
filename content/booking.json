@@ -62,7 +62,8 @@
       {
         "title": "Security deposit",
         "items": [
-          "A refundable security deposit of £3,000 is required for all reservations. This is payable separately from the rental price, one week before arrival and is normally refunded within 14 days of departure, less the cost of any damage"
+          "A refundable security deposit of £3,000 is required for all reservations. This is payable separately from the rental price, one week before arrival and is normally refunded within 14 days of departure, less the cost of any damage\n",
+          "The deposit covers any damage, breakages, missing items, additional cleaning or other charges incurred  during your stay."
         ]
       },
       {
@@ -74,7 +75,7 @@
       {
         "title": "Cancellation ",
         "items": [
-          "We understand that plans can sometimes change, please click here for our terms of cancellation\n",
+          "We understand that plans can sometimes change, please click here for our terms of cancellation\n\n",
           "Insurance: We strongly recommend that all guests arrange comprehensive travel insurance covering cancellation, illness, travel disruption and other unforeseen circumstances.\n"
         ]
       },
