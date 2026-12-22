@@ -55,31 +55,27 @@
       {
         "title": "Payment",
         "items": [
-          "A deposit of 30%is due within 3 days of booking. Your booking is confirmed once the deposit is received.",
-          "The balance is due 3 months before arrival. For bookings made within 3 months of arrival, full payment is due on booking."
+          "To secure your reservation, we kindly ask for a 30% deposit within three days of booking. Your booking is confirmed once the deposit is received.",
+          "The remaining balance is payable three months before arrival, or in full at the time of booking if your stay is less than three months away."
         ]
       },
       {
         "title": "Security deposit",
         "items": [
-          "A refundable security deposit of £3,000 is payable by bank transfer before arrival, and returned within 14 days of departure, less the cost of any damage."
+          "A refundable security deposit of £3,000 is required for all reservations. This is payable separately from the rental price, one week before arrival and is normally refunded within 14 days of departure, less the cost of any damage"
         ]
       },
       {
         "title": "Tourist tax",
         "items": [
-          "Montalcino's tourist tax per person per night is payable separately."
+          "Italian Visitors Tax is payable locally in cash on check in, it typically costs €1-€10 per person per night- please enquire before arrival for the exact amount required."
         ]
       },
       {
         "title": "Cancellation ",
         "items": [
-          "We understand that plans can sometimes change and aim to be as fair and flexible as possible while protecting confirmed bookings.\n",
-          "Deposit: The booking deposit is non-refundable. However, if you need to cancel and we successfully re-let your reserved dates, we will refund your deposit.\n",
-          "Balance Payment: Once the remaining balance has been paid, it is non-refundable. However, if we successfully re-let your cancelled dates, we will endeavour to offer a partial refund, taking into account the amount recovered from the replacement booking.\n",
-          "Insurance: We strongly recommend that all guests arrange comprehensive travel insurance covering cancellation, illness, travel disruption and other unforeseen circumstances.\n",
-          "Cancellations: All cancellations must be made in writing. We will make reasonable efforts to re-let cancelled dates but cannot guarantee that a replacement booking will be secured.\n",
-          "Refunds: Any applicable refund will be processed once the replacement booking has been confirmed and payment received"
+          "We understand that plans can sometimes change, please click here for our terms of cancellation\n",
+          "Insurance: We strongly recommend that all guests arrange comprehensive travel insurance covering cancellation, illness, travel disruption and other unforeseen circumstances.\n"
         ]
       },
       {
