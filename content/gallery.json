@@ -347,6 +347,11 @@
           "column": "Centre"
         },
         {
+          "image": "/images/pool-house-kitchen.jpg",
+          "caption": "Pool house kitchen",
+          "column": "Centre"
+        },
+        {
           "image": "/images/pool-house-bread-oven.jpg",
           "caption": "The wood-fired bread oven in the pool house",
           "column": "Centre"
@@ -355,11 +360,6 @@
           "image": "/images/pool-house-oven-fire.jpg",
           "caption": "Fire burning in the bread oven",
           "column": "Right"
-        },
-        {
-          "image": "/images/pool-house-kitchen.jpg",
-          "caption": "Pool house kitchen",
-          "column": "Centre"
         },
         {
           "image": "/images/pool-house-bathroom.jpg",
