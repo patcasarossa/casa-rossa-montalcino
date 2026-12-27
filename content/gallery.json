@@ -337,14 +337,24 @@
           "column": "Centre"
         },
         {
-          "image": "/images/pool-house-oven-fire.jpg",
-          "caption": "Fire burning in the bread oven",
-          "column": "Right"
-        },
-        {
           "image": "/images/pool-house-sitting.jpg",
           "caption": "Pool house sitting area with glass doors onto the garden",
           "column": "Left"
+        },
+        {
+          "image": "/images/8b01cfa9-4ff4-4337-b764-885befd50aa1-1.jpg",
+          "caption": "The sofa, a place to relax in the day or read a good book",
+          "column": "Centre"
+        },
+        {
+          "image": "/images/pool-house-bread-oven.jpg",
+          "caption": "The wood-fired bread oven in the pool house",
+          "column": "Centre"
+        },
+        {
+          "image": "/images/pool-house-oven-fire.jpg",
+          "caption": "Fire burning in the bread oven",
+          "column": "Right"
         },
         {
           "image": "/images/pool-house-kitchen.jpg",
@@ -355,16 +365,6 @@
           "image": "/images/pool-house-bathroom.jpg",
           "caption": "Pool house bathroom",
           "column": "Right"
-        },
-        {
-          "image": "/images/pool-house-bread-oven.jpg",
-          "caption": "The wood-fired bread oven in the pool house",
-          "column": "Centre"
-        },
-        {
-          "image": "/images/8b01cfa9-4ff4-4337-b764-885befd50aa1-1.jpg",
-          "caption": "The sofa, a place to relax in the day or read a good book",
-          "column": "Centre"
         }
       ]
     },
