@@ -1,0 +1,40 @@
+---
+permalink: terms.html
+header_solid: true
+---
+{% extends "base.njk" %}
+{% set page_data = terms %}
+{% block main %}
+<section class="terms-page">
+  <div class="wrap">
+    <p class="eyebrow">{{ terms.eyebrow | e }}</p>
+    <h1>{{ terms.heading | e }}</h1>
+{%- if terms.updated %}
+    <p class="muted">Last updated: {{ terms.updated | e }}</p>
+{%- endif %}
+    <div class="terms">
+{%- for p in terms.opening %}
+      <p>{{ p | inline | safe }}</p>
+{%- endfor %}
+{%- for sec in terms.sections %}
+{%- if sec.title %}
+      <h2 id="{{ sec.title | sectionId(terms.sections) }}">{{ sec.title | e }}</h2>
+{%- endif %}
+{%- for p in sec.paragraphs %}
+{%- set items = p | bullets %}
+{%- if items.length %}
+      <ul>
+{%- for item in items %}
+        <li>{{ item | inline | safe }}</li>
+{%- endfor %}
+      </ul>
+{%- else %}
+      <p>{{ p | inline | safe }}</p>
+{%- endif %}
+{%- endfor %}
+{%- endfor %}
+    </div>
+    <p class="terms-back"><a href="booking.html#enquire">Back to booking</a></p>
+  </div>
+</section>
+{% endblock %}
