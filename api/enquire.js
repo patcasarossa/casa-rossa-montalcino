@@ -8,6 +8,7 @@ const FIELDS = [
   ['guests', 'Guests'],
   ['week', 'Preferred week'],
   ['message', 'Message'],
+  ['terms', 'Agreed to terms and conditions'],
   ['page', 'Sent from page'],
 ];
 
