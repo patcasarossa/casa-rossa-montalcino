@@ -75,7 +75,7 @@
       {
         "title": "Cancellation ",
         "items": [
-          "We understand that plans can sometimes change, please click here for our terms of cancellation\n\n",
+          "We understand that plans can sometimes change, please [click here](terms.html#cancellation) for our terms of cancellation\n\n",
           "Insurance: We strongly recommend that all guests arrange comprehensive travel insurance covering cancellation, illness, travel disruption and other unforeseen circumstances.\n"
         ]
       },
