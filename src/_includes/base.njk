@@ -40,6 +40,7 @@
       <p>Email {% if settings.email %}<a href="mailto:{{ settings.email | e }}">{{ settings.email | e }}</a>{% else %}<span class="todo">to add</span>{% endif %}<br>Instagram {% if settings.instagram %}<a href="https://www.instagram.com/{{ settings.instagram | replace('@', '') | e }}/">{{ settings.instagram | e }}</a>{% else %}<span class="todo">to add</span>{% endif %}</p>
       <p>CIN {% if settings.cin %}{{ settings.cin | e }}{% else %}<span class="todo">to add</span>{% endif %}</p>
 {% endif %}
+      <p><a href="terms.html">Terms and Conditions</a></p>
     </div>
   </div>
 </footer>
