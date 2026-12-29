@@ -347,7 +347,7 @@ content:
               - { name: title, label: Title, type: string }
               - { name: note, label: Note, type: text }
               - { name: photos, component: galleryPhoto }
-
+  - { name: terms, label: Terms and conditions page, type: file, path: content/terms.json, format: json, fields: [ { name: meta_title, component: seo }, { name: meta_description, label: Google description, type: text }, { name: eyebrow, label: Small heading, type: string }, { name: heading, label: Heading, type: string }, { name: updated, label: Last updated, type: string, description: "e.g. 1 January 2027. Leave blank to hide." }, { name: opening, label: Opening paragraphs, type: text, list: true }, { name: sections, label: Sections, type: object, list: { collapsible: { collapsed: true, summary: "{fields.title}" } }, description: "For a small heading, add a paragraph in **double stars**. For bullet points, add one paragraph with each line starting with a dash and a space.", fields: [ { name: title, label: Title, type: string }, { name: paragraphs, label: Paragraphs, type: text, list: true } ] } ] }
   - name: settings
     label: Contact details (footer)
     type: file
