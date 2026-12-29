@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
 
-const CONTENT = ["settings", "home", "house", "area", "services", "booking", "gallery"];
+const CONTENT = ["settings", "home", "house", "area", "services", "booking", "terms", "gallery"];
 const LARGE = 2000; // longest side for full-size photos
 const SMALL = 800; // longest side for thumbnails
 
@@ -111,6 +111,17 @@ export default function (eleventyConfig) {
   });
   eleventyConfig.addFilter("inline", inline);
   eleventyConfig.addFilter("arrange", arrange);
+  // Terms page: a paragraph whose lines all start with "- " is shown as bullet points.
+  eleventyConfig.addFilter("bullets", (text) => {
+    const lines = String(text || "").split("\n").map((l) => l.trim()).filter(Boolean);
+    return lines.length && lines.every((l) => l.startsWith("- ")) ? lines.map((l) => l.slice(2)) : [];
+  });
+  // Terms page: the first section about cancelling is always #cancellation, whatever its
+  // number or exact title, so the link on the Booking page keeps working.
+  eleventyConfig.addFilter("sectionId", (title, sections) => {
+    const first = (sections || []).find((x) => /cancel/i.test(x.title || ""));
+    return first && first.title === title ? "cancellation" : slug(title);
+  });
 
   eleventyConfig.addPassthroughCopy("styles.css");
   eleventyConfig.addPassthroughCopy("script.js");
